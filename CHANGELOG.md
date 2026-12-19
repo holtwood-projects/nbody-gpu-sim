@@ -22,6 +22,7 @@ nbody-gpu-sim 是一个基于 CUDA 加速的 N 体粒子模拟系统，提供实
 
 ### 修复
 
+- 安全：更新文档站依赖锁，并强制 VitePress 构建链使用已修复的 Vite 6 / esbuild 版本。
 - 修复 CUDA 构建下 `types.hpp` 中 int3 重复定义，以及其 CUDA 检测条件与 error_handling.hpp 不一致导致的编译错误。
 - `integrator.cu` 补充 `include force_calculator.hpp`，消除“pointer to incomplete class type”CUDA 编译错误。
 - GPU 无关测试改用范围校验（`validateParticleCountRange`），避免在无 GPU 的 CI runner 上探测 CUDA 设备失败。
