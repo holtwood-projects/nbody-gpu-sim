@@ -3,28 +3,8 @@ name: CI
 on:
   push:
     branches: [main]
-    paths:
-      - '**.cpp'
-      - '**.cu'
-      - '**.cuh'
-      - '**.hpp'
-      - 'CMakeLists.txt'
-      - 'cmake/**'
-      - 'scripts/**'
-      - '.github/workflows/**'
-      - '.clang-format'
   pull_request:
     branches: [main]
-    paths:
-      - '**.cpp'
-      - '**.cu'
-      - '**.cuh'
-      - '**.hpp'
-      - 'CMakeLists.txt'
-      - 'cmake/**'
-      - 'scripts/**'
-      - '.github/workflows/**'
-      - '.clang-format'
   workflow_dispatch:
 
 permissions:
